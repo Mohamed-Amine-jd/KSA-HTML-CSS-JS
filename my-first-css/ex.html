@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 4 — Advanced Selectors</title>
+  <style>
+
+    div p {
+      color: blue;
+    }
+
+
+    input[type="password"] {
+      border: 2px solid red;
+    }
+
+    h2 + p {
+      color: green;
+    }
+
+    h2 ~ p {
+      color: purple;
+    }
+
+   
+  
+  </style>
+</head>
+<body>
+
+  <div>
+    <p>First paragraph inside the div (blue).</p>
+    <p>Second paragraph inside the div (blue).</p>
+  </div>
+
+ 
+  <p>Paragraph outside the div (default color).</p>
+
+  
+  <input type="text" placeholder="Username">
+  <input type="password" placeholder="Password">
+
+
+  <h2>Heading</h2>
+  <p>First paragraph immediately after the heading (green).</p>
+  <p>Second paragraph after the heading (purple).</p>
+</body>
+</html>
