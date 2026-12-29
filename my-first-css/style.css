@@ -104,7 +104,7 @@
         box-sizing: border-box;
     }
 
-    p{
+    h1{
         color: blue;
        
         font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -113,6 +113,20 @@
 
         text-transform: uppercase;
         text-align: center;
+    }
+
+    .description{
+        font-size: 10px;
+        line-height: 1.6;
+        letter-spacing: 3px;
+
+        word-spacing: 5px;
+
+        
+    }
+
+    span{
+    text-decoration: underline;
     }
 
 
