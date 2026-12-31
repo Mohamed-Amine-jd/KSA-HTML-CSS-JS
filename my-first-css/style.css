@@ -79,9 +79,9 @@
     li:nth-child(3){
         color: blue;
 
-    }
+    }*/
 
-*/
+
     .card{
         width: 300px;
         border: 2px solid black;
@@ -99,6 +99,7 @@
 
 
     }
+    /*
 
     *{
         box-sizing: border-box;
@@ -129,7 +130,46 @@
     text-decoration: underline;
     }
 
+ 
+
+      
+
+        .bloc{
+            
+            background-color: blue;
+            padding: 8px;
+            margin-bottom: 8px;
+            visibility: hidden;
+        }
+
+        .line{
+            display: inline;
+            background-color: blueviolet;
+            width: 300px;
+            padding: 4px;
+        }
 
 
 
 
+
+*/
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Tablette */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Smartphone */
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
