@@ -167,4 +167,50 @@
     width: 150px;
     height: 100px;
 }*/
+/*
+.container{
+    display: flex;
+    background-color: lightgray;
+    height: 500px;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 100px;
+    gap: 10px;
+   
+}
 
+.box{
+    
+    background-color: steelblue;
+    padding: 30px;
+    margin: 5px;
+    text-align: center;
+}
+*/
+
+.container{
+    display: flex;
+    
+    gap: 10px;
+   
+}
+
+.box{
+    flex: 1;
+    background-color: steelblue;
+    padding: 30px;
+    margin: 5px;
+    text-align: center;
+}
+
+
+/*smartphone*/
+@media(max-width:600px){
+    .container{
+        flex-direction: column;
+    }
+}
